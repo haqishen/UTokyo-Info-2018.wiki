@@ -6,4 +6,4 @@
 
 * [各研究科研究生入学时间表 (工学已更至今年)](https://github.com/haqishen/UTokyo-Info-2018/wiki/%E5%90%84%E7%A0%94%E7%A9%B6%E7%A7%91%E7%A0%94%E7%A9%B6%E7%94%9F%E5%85%A5%E5%AD%A6%E6%97%B6%E9%97%B4%E8%A1%A8)
 
-* [出愿材料汇总](https://docs.google.com/spreadsheets/d/1LgcKCpMLuSzkViCexLNoBzghIuNGdPUJOSPHGOy2y9U/edit?usp=sharing)
+* [各研究科修士&研究生出愿材料汇总](https://docs.google.com/spreadsheets/d/1LgcKCpMLuSzkViCexLNoBzghIuNGdPUJOSPHGOy2y9U/edit?usp=sharing)
