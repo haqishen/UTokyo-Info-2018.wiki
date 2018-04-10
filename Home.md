@@ -12,3 +12,5 @@
     * 鉴于所有研究生的申请（还有少数专业的修士）需要大学的老师提供推荐信，所以，[怎么问教授要推荐信？](https://www.zhihu.com/question/20780166)
 
 * [各研究科修士&研究生入学的18年时间表](https://docs.google.com/spreadsheets/d/12uAWDAb2nqxREz0245CkAgHjzT84ZgP9L8vwtdsa3bM/edit?usp=sharing)
+
+* [有关机器学习的研究室]()
