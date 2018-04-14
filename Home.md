@@ -13,4 +13,4 @@
 
 * [各研究科修士&研究生入学的18年时间表](https://docs.google.com/spreadsheets/d/12uAWDAb2nqxREz0245CkAgHjzT84ZgP9L8vwtdsa3bM/edit?usp=sharing)
 
-* [有关机器学习的研究室](https://github.com/haqishen/UTokyo-Info-2018/wiki/%E6%9C%89%E5%85%B3%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%9A%84%E7%A0%94%E7%A9%B6%E5%AE%A4) 未完成
+* [有关机器学习的研究室](https://github.com/haqishen/UTokyo-Info-2018/wiki/%E6%9C%89%E5%85%B3%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%9A%84%E7%A0%94%E7%A9%B6%E5%AE%A4) 
