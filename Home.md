@@ -4,7 +4,7 @@
 
 东京大学关于AI的研究室入学信息汇总
 
-* [各研究科修士入学时间表](https://github.com/haqishen/UTokyo-Info-2018/wiki/%E5%90%84%E7%A0%94%E7%A9%B6%E7%A7%91%E4%BF%AE%E5%A3%AB%E5%85%A5%E5%AD%A6%E6%97%B6%E9%97%B4%E8%A1%A8) (目前只有去年的)
+* [各研究科修士入学时间表](https://github.com/haqishen/UTokyo-Info-2018/wiki/%E5%90%84%E7%A0%94%E7%A9%B6%E7%A7%91%E4%BF%AE%E5%A3%AB%E5%85%A5%E5%AD%A6%E6%97%B6%E9%97%B4%E8%A1%A8) (目前只有去年的，今年的募集要项预计5月7日以后 release)
 
 * [各研究科研究生入学时间表](https://github.com/haqishen/UTokyo-Info-2018/wiki/%E5%90%84%E7%A0%94%E7%A9%B6%E7%A7%91%E7%A0%94%E7%A9%B6%E7%94%9F%E5%85%A5%E5%AD%A6%E6%97%B6%E9%97%B4%E8%A1%A8) (已全部更至最新)
 
