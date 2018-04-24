@@ -17,4 +17,4 @@
 
 * [写研究计划书的时候可以参考的ネタ](https://github.com/haqishen/UTokyo-Info-2018/wiki/%E7%A0%94%E7%A9%B6%E3%83%8D%E3%82%BF)
 
-* [研究计划书草稿](https://docs.google.com/document/d/184D3Xcjb1AK8MsNPItBevTrxdSyj3jJOD_pUEQlz9g4/edit?usp=sharing)
+* [研究计划书草稿](https://docs.google.com/document/d/184D3Xcjb1AK8MsNPItBevTrxdSyj3jJOD_pUEQlz9g4/edit)
